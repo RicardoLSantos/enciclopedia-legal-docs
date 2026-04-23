@@ -1,0 +1,18 @@
+title: Enciclopédia — Legal Documents
+description: Public legal documents (Privacy Policy, Terms) for Enciclopédia iOS apps
+theme: jekyll-theme-minimal
+url: "https://ricardolsantos.github.io"
+baseurl: "/enciclopedia-legal-docs"
+author:
+  name: Ricardo Lourenço Santos
+  email: privacy@enciclopedia-resiliencia.pt
+show_downloads: false
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
